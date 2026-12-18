@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "memecloud"
+version = "1.0.0"
+displayName = "Meme Cloud"
+description = '''A little white cloud floats above you and plays a random animated GIF. Powered by GIPHY.'''
+
+[[dependencies.memecloud]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.memecloud]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"

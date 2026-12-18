@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = '1.0.0'
+group = 'com.example'
+
+base {
+    archivesName = 'memecloud'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+}
+
+neoForge {
+    version = '21.1.172'
+
+    runs {
+        client {
+            client()
+        }
+    }
+
+    mods {
+        memecloud {
+            sourceSet sourceSets.main
+        }
+    }
+}
